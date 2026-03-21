@@ -7,12 +7,12 @@ Welcome to Rodrigo Alberto home page
 
 # What I done
 
-System Developer in [Institute of Informatics, Public Institute](http://www.seg-social.pt/ii-ip-instituto-de-informatica-ip)
-Collaborator in the development of the information system´s core procurement and contracts.
+[Institute of Informatics, Public Institute](http://www.seg-social.pt/ii-ip-instituto-de-informatica-ip)
+Collaborator in the development of the information system´s of procurement and contracts.
 
 [Secondary School Teacher](https://www.dgae.mec.pt/) Teach matematics and economics sciences.
 
-Degree in Economics Science in [Lisbon School of Economic and Management](https://www.iseg.ulisboa.pt/) where i work on statistical models and econometric forecasts.
+Degree in Economics Science in [Lisbon School of Economic and Management](https://www.iseg.ulisboa.pt/) Work on statistical models and econometric forecasts.
 
 # Links
 
