@@ -18,7 +18,7 @@ Degree in Economics Science in [Lisbon School of Economic and Management](https:
 
 [My Linkedin](https://www.linkedin.com/in/rodalbert/)
 
-[My Github profile](https://github.com/rodalbert)
+
 
 
 
