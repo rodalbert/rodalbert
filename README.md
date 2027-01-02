@@ -36,7 +36,7 @@ I work across economics, data, education and digital initiatives. My background 
 
 ---
 
-*Based in Portugal. Interested in economics, data, public services, education and practical technology.*
+*Based in Portugal. Interested in economics, data, education and practical technology.*
 
 
 
