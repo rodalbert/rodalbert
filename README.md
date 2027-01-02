@@ -25,7 +25,7 @@ I work across economics, data, education and digital initiatives. My background 
 
 ## Selected projects
 
-- **[Pesca de Lazer Embarcada](https://rodalbert.github.io/rodalbert/)** — a community initiative focused on recreational boat fishing around Peniche and Portugal's West Coast.
+- **[Pesca de Lazer Embarcada](https://rodalbert.github.io/rodalbert/)** — a community initiative focused on recreational boat fishing around Portugal.
 - **[GitHub repositories](https://github.com/rodalbert?tab=repositories)** — code, experiments and digital projects.
 
 ## Connect
