@@ -2,7 +2,9 @@
 
 ## Hi,
 
-🌱 I am #Rodrigo Alberto,
+🌱 I am 
+
+# Rodrigo Alberto
 
 **Economics graduate · Data analysis · Education · Digital projects**
 
